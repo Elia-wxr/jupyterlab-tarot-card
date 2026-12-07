@@ -20,7 +20,7 @@ Tarot JupyterLab is an English-language JupyterLab sidebar extension for drawing
 Search `jupyterlab-tarot-card`
 ### PyPi
 ```bash
-pip install jupyter-tarot-card
+pip install jupyterlab-tarot-card
 ```
 ### Mannual Install
 Download packages on [Github Release](https://github.com/Elia-wxr/jupyterlab-tarot-card/releases) and use `pip install` command to install this package.
